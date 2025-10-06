@@ -1,0 +1,192 @@
+[gd_scene load_steps=4 format=3 uid="uid://ceiysfa6fdxq5"]
+
+[ext_resource type="Script" path="res://Scripts/WelcomeMenuUiScene.cs" id="1_gt1j8"]
+[ext_resource type="Theme" uid="uid://d0f0aa3kldwm3" path="res://Scenes/UI/Panel/WoodenPanel.tres" id="2_lr5uw"]
+[ext_resource type="Theme" uid="uid://cerqnw4pbtnl2" path="res://Scenes/UI/game_ui_theme.tres" id="3_8chbm"]
+
+[node name="WelcomeMenuUi" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 437.0
+offset_bottom = 256.0
+script = ExtResource("1_gt1j8")
+
+[node name="MenuMain" type="MarginContainer" parent="."]
+custom_minimum_size = Vector2(175, 0)
+layout_mode = 1
+offset_right = 175.0
+offset_bottom = 213.0
+size_flags_horizontal = 0
+size_flags_vertical = 8
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="VBoxContainer" type="PanelContainer" parent="MenuMain"]
+layout_mode = 2
+size_flags_vertical = 0
+theme = ExtResource("2_lr5uw")
+theme_type_variation = &"WoodenPanel"
+
+[node name="MarginContainer" type="MarginContainer" parent="MenuMain/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="MenuMain/VBoxContainer/MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 5
+
+[node name="Label" type="Label" parent="MenuMain/VBoxContainer/MarginContainer/VBoxContainer2"]
+layout_mode = 2
+theme = ExtResource("3_8chbm")
+text = "Menu"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MenuMain/VBoxContainer/MarginContainer/VBoxContainer2"]
+layout_mode = 2
+theme = ExtResource("3_8chbm")
+
+[node name="BtnListKarya" type="Button" parent="MenuMain/VBoxContainer/MarginContainer/VBoxContainer2/VBoxContainer"]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+size_flags_vertical = 4
+theme = ExtResource("3_8chbm")
+theme_type_variation = &"StartMenuButton"
+text = "List Karya
+"
+
+[node name="BtnAbout" type="Button" parent="MenuMain/VBoxContainer/MarginContainer/VBoxContainer2/VBoxContainer"]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+theme_type_variation = &"StartMenuButton"
+text = "About"
+
+[node name="BtnGuide" type="Button" parent="MenuMain/VBoxContainer/MarginContainer/VBoxContainer2/VBoxContainer"]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+theme_type_variation = &"StartMenuButton"
+text = "Guide"
+
+[node name="BtnExit" type="Button" parent="MenuMain/VBoxContainer/MarginContainer/VBoxContainer2/VBoxContainer"]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+theme_type_variation = &"StartMenuButton"
+text = "Exit"
+
+[node name="MenuKarya" type="MarginContainer" parent="."]
+custom_minimum_size = Vector2(175, 0)
+layout_mode = 2
+offset_left = 179.0
+offset_top = -1.0
+offset_right = 437.247
+offset_bottom = 222.0
+size_flags_horizontal = 0
+size_flags_vertical = 8
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="VBoxContainer" type="PanelContainer" parent="MenuKarya"]
+layout_mode = 2
+size_flags_vertical = 0
+theme = ExtResource("2_lr5uw")
+theme_type_variation = &"WoodenPanel"
+
+[node name="MarginContainer" type="MarginContainer" parent="MenuKarya/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MenuKarya/VBoxContainer/MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Label" type="Label" parent="MenuKarya/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 0
+theme = ExtResource("3_8chbm")
+text = "List Karya"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MenuKarya/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MenuKarya/VBoxContainer/MarginContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+theme = ExtResource("3_8chbm")
+
+[node name="BtnKarya1" type="Button" parent="MenuKarya/VBoxContainer/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer"]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+size_flags_vertical = 4
+theme = ExtResource("3_8chbm")
+theme_type_variation = &"StartMenuButton"
+text = "Karya 1"
+
+[node name="BtnKarya2" type="Button" parent="MenuKarya/VBoxContainer/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer"]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+size_flags_vertical = 4
+theme = ExtResource("3_8chbm")
+theme_type_variation = &"StartMenuButton"
+text = "Karya 2"
+
+[node name="BtnKarya3" type="Button" parent="MenuKarya/VBoxContainer/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer"]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+size_flags_vertical = 4
+theme = ExtResource("3_8chbm")
+theme_type_variation = &"StartMenuButton"
+text = "Karya 3"
+
+[node name="BtnBack" type="Button" parent="MenuKarya/VBoxContainer/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer"]
+custom_minimum_size = Vector2(35, 35)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+theme = ExtResource("3_8chbm")
+theme_type_variation = &"BackButton"
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="MenuKarya/VBoxContainer/MarginContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+
+[node name="BtnKarya4" type="Button" parent="MenuKarya/VBoxContainer/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer2"]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+size_flags_vertical = 4
+theme = ExtResource("3_8chbm")
+theme_type_variation = &"StartMenuButton"
+text = "Karya 4"
+
+[node name="BtnKarya5" type="Button" parent="MenuKarya/VBoxContainer/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer2"]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+size_flags_vertical = 4
+theme = ExtResource("3_8chbm")
+theme_type_variation = &"StartMenuButton"
+text = "Karya 5"
+
+[node name="BtnKarya6" type="Button" parent="MenuKarya/VBoxContainer/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer2"]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+size_flags_vertical = 4
+theme = ExtResource("3_8chbm")
+theme_type_variation = &"StartMenuButton"
+text = "Karya 6"
+
+[connection signal="pressed" from="MenuMain/VBoxContainer/MarginContainer/VBoxContainer2/VBoxContainer/BtnListKarya" to="." method="_on_btn_list_karya_pressed"]
+[connection signal="pressed" from="MenuMain/VBoxContainer/MarginContainer/VBoxContainer2/VBoxContainer/BtnAbout" to="." method="_on_btn_about_pressed"]
+[connection signal="pressed" from="MenuMain/VBoxContainer/MarginContainer/VBoxContainer2/VBoxContainer/BtnGuide" to="." method="_on_btn_guide_pressed"]
+[connection signal="pressed" from="MenuMain/VBoxContainer/MarginContainer/VBoxContainer2/VBoxContainer/BtnExit" to="." method="_on_btn_exit_pressed"]
+[connection signal="pressed" from="MenuKarya/VBoxContainer/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer/BtnKarya1" to="." method="_on_btn_karya_1_pressed"]
+[connection signal="pressed" from="MenuKarya/VBoxContainer/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer/BtnKarya2" to="." method="_on_btn_karya_2_pressed"]
+[connection signal="pressed" from="MenuKarya/VBoxContainer/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer/BtnKarya3" to="." method="_on_btn_karya_3_pressed"]
+[connection signal="pressed" from="MenuKarya/VBoxContainer/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer/BtnBack" to="." method="_on_btn_back_pressed"]
+[connection signal="pressed" from="MenuKarya/VBoxContainer/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer2/BtnKarya4" to="." method="_on_btn_karya_4_pressed"]
+[connection signal="pressed" from="MenuKarya/VBoxContainer/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer2/BtnKarya5" to="." method="_on_btn_karya_5_pressed"]
+[connection signal="pressed" from="MenuKarya/VBoxContainer/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer2/BtnKarya6" to="." method="_on_btn_karya_6_pressed"]

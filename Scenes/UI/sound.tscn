@@ -1,0 +1,16 @@
+[gd_scene load_steps=4 format=3 uid="uid://duxlyr320aiqj"]
+
+[ext_resource type="Script" path="res://Scripts/Sound.cs" id="1_yxg6o"]
+[ext_resource type="AudioStream" uid="uid://dc807t1cv7kbh" path="res://Assets/Audio/beep-hover.mp3" id="2_lfqfd"]
+[ext_resource type="AudioStream" uid="uid://itwjyo2uqf53" path="res://Assets/Audio/beep-selected.mp3" id="3_esafp"]
+
+[node name="Sound" type="Node2D"]
+script = ExtResource("1_yxg6o")
+
+[node name="HoverPlayer" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("2_lfqfd")
+volume_db = 1.0
+
+[node name="ClickPlayer" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("3_esafp")
+volume_db = 0.5

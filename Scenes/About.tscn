@@ -1,0 +1,161 @@
+[gd_scene load_steps=7 format=3 uid="uid://dxn4pvqq76s1n"]
+
+[ext_resource type="Script" path="res://Scripts/About.cs" id="1_6oxj2"]
+[ext_resource type="PackedScene" uid="uid://byx5ram8bx6f5" path="res://Scenes/UI/Panel/WoodenPanel.tscn" id="2_bfra1"]
+[ext_resource type="Texture2D" uid="uid://gqds5dhcbdw7" path="res://Assets/image/low.png" id="3_3yyj6"]
+[ext_resource type="Theme" uid="uid://cerqnw4pbtnl2" path="res://Scenes/UI/game_ui_theme.tres" id="3_kdqfr"]
+[ext_resource type="PackedScene" uid="uid://chty2r2car8i5" path="res://Scenes/UI/Panel/DarkWoodenPanel.tscn" id="4_5t8dq"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hd7mv"]
+bg_color = Color(0.0235294, 0.0235294, 0.0235294, 0.588235)
+
+[node name="About" type="Control"]
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_6oxj2")
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 0
+offset_left = -327.0
+offset_top = -186.0
+offset_right = 331.0
+offset_bottom = 189.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_hd7mv")
+
+[node name="WoodenPanel" parent="." instance=ExtResource("2_bfra1")]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -169.0
+offset_top = -106.0
+offset_right = 168.247
+offset_bottom = 107.0
+
+[node name="MarginContainer" type="MarginContainer" parent="WoodenPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="VBoxContainer" type="VBoxContainer" parent="WoodenPanel/MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="HBoxContainer" type="HBoxContainer" parent="WoodenPanel/MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 150
+
+[node name="Label" type="Label" parent="WoodenPanel/MarginContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+theme = ExtResource("3_kdqfr")
+text = "About Creator"
+
+[node name="Button" type="Button" parent="WoodenPanel/MarginContainer/VBoxContainer/HBoxContainer"]
+custom_minimum_size = Vector2(25, 25)
+layout_mode = 2
+size_flags_horizontal = 8
+theme = ExtResource("3_kdqfr")
+theme_type_variation = &"CloseButton"
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="WoodenPanel/MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 41
+
+[node name="VBoxContainer5" type="VBoxContainer" parent="WoodenPanel/MarginContainer/VBoxContainer/HBoxContainer2"]
+layout_mode = 2
+theme_override_constants/separation = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="WoodenPanel/MarginContainer/VBoxContainer/HBoxContainer2/VBoxContainer5"]
+layout_mode = 2
+theme_override_constants/separation = -2
+
+[node name="Label2" type="Label" parent="WoodenPanel/MarginContainer/VBoxContainer/HBoxContainer2/VBoxContainer5/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.320443, 0.176399, 0.00652802, 1)
+theme_override_constants/line_spacing = -6
+theme_override_font_sizes/font_size = 11
+text = "Nama"
+
+[node name="Label3" type="Label" parent="WoodenPanel/MarginContainer/VBoxContainer/HBoxContainer2/VBoxContainer5/VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 11
+text = "Farras Fadhil S"
+
+[node name="VBoxContainer3" type="VBoxContainer" parent="WoodenPanel/MarginContainer/VBoxContainer/HBoxContainer2/VBoxContainer5"]
+layout_mode = 2
+theme_override_constants/separation = -2
+
+[node name="Label2" type="Label" parent="WoodenPanel/MarginContainer/VBoxContainer/HBoxContainer2/VBoxContainer5/VBoxContainer3"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.320443, 0.176399, 0.00652802, 1)
+theme_override_constants/line_spacing = -6
+theme_override_font_sizes/font_size = 11
+text = "Organisasi"
+
+[node name="Label3" type="Label" parent="WoodenPanel/MarginContainer/VBoxContainer/HBoxContainer2/VBoxContainer5/VBoxContainer3"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 11
+text = "Politeknik Negeri Bandung"
+
+[node name="VBoxContainer4" type="VBoxContainer" parent="WoodenPanel/MarginContainer/VBoxContainer/HBoxContainer2/VBoxContainer5"]
+layout_mode = 2
+theme_override_constants/separation = -2
+
+[node name="Label2" type="Label" parent="WoodenPanel/MarginContainer/VBoxContainer/HBoxContainer2/VBoxContainer5/VBoxContainer4"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.320443, 0.176399, 0.00652802, 1)
+theme_override_constants/line_spacing = -6
+theme_override_font_sizes/font_size = 11
+text = "Kelas"
+
+[node name="Label3" type="Label" parent="WoodenPanel/MarginContainer/VBoxContainer/HBoxContainer2/VBoxContainer5/VBoxContainer4"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 11
+text = "2A D3 Teknik Informatika"
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="WoodenPanel/MarginContainer/VBoxContainer/HBoxContainer2/VBoxContainer5"]
+layout_mode = 2
+theme_override_constants/separation = -2
+
+[node name="Label2" type="Label" parent="WoodenPanel/MarginContainer/VBoxContainer/HBoxContainer2/VBoxContainer5/VBoxContainer2"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.320443, 0.176399, 0.00652802, 1)
+theme_override_constants/line_spacing = -6
+theme_override_font_sizes/font_size = 11
+text = "Art"
+
+[node name="Label3" type="Label" parent="WoodenPanel/MarginContainer/VBoxContainer/HBoxContainer2/VBoxContainer5/VBoxContainer2"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.262793, 0.882403, 0.55271, 1)
+theme_override_font_sizes/font_size = 11
+text = "cupnooble"
+
+[node name="Label4" type="Label" parent="WoodenPanel/MarginContainer/VBoxContainer/HBoxContainer2/VBoxContainer5/VBoxContainer2"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 11
+text = "https://cupnooble.itch.io/"
+
+[node name="MarginContainer" type="MarginContainer" parent="WoodenPanel/MarginContainer/VBoxContainer/HBoxContainer2/VBoxContainer5"]
+layout_mode = 2
+
+[node name="Profile" parent="WoodenPanel/MarginContainer/VBoxContainer/HBoxContainer2" instance=ExtResource("4_5t8dq")]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+
+[node name="Low" type="Sprite2D" parent="WoodenPanel/MarginContainer/VBoxContainer/HBoxContainer2/Profile"]
+position = Vector2(52.5, 67.3764)
+scale = Vector2(0.274, 0.274)
+texture = ExtResource("3_3yyj6")
+
+[connection signal="pressed" from="WoodenPanel/MarginContainer/VBoxContainer/HBoxContainer/Button" to="." method="_on_button_pressed"]

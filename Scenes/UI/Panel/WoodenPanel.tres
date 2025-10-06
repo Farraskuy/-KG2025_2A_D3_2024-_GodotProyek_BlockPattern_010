@@ -1,0 +1,32 @@
+[gd_resource type="Theme" load_steps=6 format=3 uid="uid://d0f0aa3kldwm3"]
+
+[ext_resource type="Texture2D" uid="uid://bxqir1tft8c23" path="res://Assets/UI/Sprite sheet for Basic Pack.png" id="1_sxd12"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_22mf0"]
+atlas = ExtResource("1_sxd12")
+region = Rect2(293, 101, 38, 38)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_nbboy"]
+texture = SubResource("AtlasTexture_22mf0")
+texture_margin_left = 7.35786
+texture_margin_top = 7.35786
+texture_margin_right = 7.68487
+texture_margin_bottom = 7.52137
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l6iav"]
+atlas = ExtResource("1_sxd12")
+region = Rect2(293, 5, 38, 38)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_mxtk6"]
+texture = SubResource("AtlasTexture_l6iav")
+texture_margin_left = 7.1236
+texture_margin_top = 7.1236
+texture_margin_right = 7.1236
+texture_margin_bottom = 7.55273
+region_rect = Rect2(0, 0, 38, 38)
+
+[resource]
+DarkWoodenPanel/base_type = &"PanelContainer"
+DarkWoodenPanel/styles/panel = SubResource("StyleBoxTexture_nbboy")
+WoodenPanel/base_type = &"PanelContainer"
+WoodenPanel/styles/panel = SubResource("StyleBoxTexture_mxtk6")

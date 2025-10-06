@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://c81sodk6ucdqj"]
+
+[ext_resource type="AudioStream" uid="uid://cr1rxaoddwq6x" path="res://Assets/Audio/game-music.mp3" id="1_n6fdm"]
+[ext_resource type="PackedScene" uid="uid://duxlyr320aiqj" path="res://Scenes/UI/sound.tscn" id="2_fsgnc"]
+
+[node name="BgMusic" type="Node2D"]
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("1_n6fdm")
+volume_db = 9.0
+autoplay = true
+
+[node name="Sound" parent="." instance=ExtResource("2_fsgnc")]
+position = Vector2(-16, -13)

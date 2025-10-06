@@ -1,0 +1,40 @@
+[gd_scene load_steps=6 format=3 uid="uid://dvdwbuf4b11k3"]
+
+[ext_resource type="Script" path="res://Scripts/Karya4.cs" id="1_cpcvm"]
+[ext_resource type="PackedScene" uid="uid://tg7k2dmpf8eo" path="res://Scenes/UI/board.tscn" id="2_31lsc"]
+[ext_resource type="Theme" uid="uid://cerqnw4pbtnl2" path="res://Scenes/UI/game_ui_theme.tres" id="2_bdj7h"]
+[ext_resource type="Script" path="res://Scripts/ButtonToWelcom.cs" id="3_6uj1a"]
+[ext_resource type="PackedScene" uid="uid://d2ripogbqg3ku" path="res://Scenes/Music/BG_Music2.tscn" id="4_rss33"]
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_cpcvm")
+
+[node name="Board" parent="." instance=ExtResource("2_31lsc")]
+metadata/_edit_use_anchors_ = true
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+offset_left = 17.0
+offset_top = 13.0
+offset_right = 111.0
+offset_bottom = 40.0
+
+[node name="Button" type="Button" parent="HBoxContainer"]
+custom_minimum_size = Vector2(20, 20)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme = ExtResource("2_bdj7h")
+theme_type_variation = &"BackButton"
+script = ExtResource("3_6uj1a")
+
+[node name="Label" type="Label" parent="HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+theme = ExtResource("2_bdj7h")
+theme_override_font_sizes/font_size = 14
+text = "Kembali"
+
+[node name="BgMusic2" parent="." instance=ExtResource("4_rss33")]
+position = Vector2(29, 28)
+
+[connection signal="pressed" from="HBoxContainer/Button" to="HBoxContainer/Button" method="_on_pressed"]

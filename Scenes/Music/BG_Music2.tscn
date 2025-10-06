@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://d2ripogbqg3ku"]
+
+[ext_resource type="AudioStream" uid="uid://dnpo7uw38v5wk" path="res://Assets/Audio/game-music-karya.mp3" id="1_h8b8n"]
+[ext_resource type="PackedScene" uid="uid://duxlyr320aiqj" path="res://Scenes/UI/sound.tscn" id="2_d4pf5"]
+
+[node name="BgMusic2" type="Node2D"]
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("1_h8b8n")
+volume_db = 10.0
+autoplay = true
+
+[node name="Sound" parent="." instance=ExtResource("2_d4pf5")]
+position = Vector2(-16, -13)
