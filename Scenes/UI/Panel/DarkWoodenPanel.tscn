@@ -1,6 +1,6 @@
 [gd_scene load_steps=2 format=3 uid="uid://chty2r2car8i5"]
 
-[ext_resource type="Theme" uid="uid://d0f0aa3kldwm3" path="res://Scenes/UI/Panel/WoodenPanel.tres" id="1_cxwen"]
+[ext_resource type="Theme" uid="uid://d0f0aa3kldwm3" path="res://Assets/WoodenPanel.tres" id="1_cxwen"]
 
 [node name="WoodenPanel" type="PanelContainer"]
 anchors_preset = 15

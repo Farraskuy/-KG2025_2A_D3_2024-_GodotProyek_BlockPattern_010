@@ -1,6 +1,6 @@
 [gd_scene load_steps=7 format=3 uid="uid://c1sdk7ax7bwcv"]
 
-[ext_resource type="Script" path="res://Scripts/Guide.cs" id="1_l2xgk"]
+[ext_resource type="Script" path="res://Scripts/UI/Guide.cs" id="1_l2xgk"]
 [ext_resource type="PackedScene" uid="uid://byx5ram8bx6f5" path="res://Scenes/UI/Panel/WoodenPanel.tscn" id="2_l3bxu"]
 [ext_resource type="Theme" uid="uid://cerqnw4pbtnl2" path="res://Scenes/UI/game_ui_theme.tres" id="3_vcerk"]
 [ext_resource type="PackedScene" uid="uid://chty2r2car8i5" path="res://Scenes/UI/Panel/DarkWoodenPanel.tscn" id="4_ekmi1"]

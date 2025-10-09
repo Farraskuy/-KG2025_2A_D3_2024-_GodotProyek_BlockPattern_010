@@ -1,16 +1,16 @@
 [gd_scene load_steps=7 format=3 uid="uid://bdsh258xci866"]
 
-[ext_resource type="Script" path="res://Scripts/Karya6.cs" id="1_cw8p6"]
-[ext_resource type="PackedScene" uid="uid://tg7k2dmpf8eo" path="res://Scenes/UI/board.tscn" id="2_xwn8i"]
-[ext_resource type="Theme" uid="uid://cerqnw4pbtnl2" path="res://Scenes/UI/game_ui_theme.tres" id="3_8t77x"]
-[ext_resource type="Script" path="res://Scripts/ButtonToWelcom.cs" id="4_ldt6i"]
-[ext_resource type="PackedScene" uid="uid://d2ripogbqg3ku" path="res://Scenes/Music/BG_Music2.tscn" id="5_o3738"]
-[ext_resource type="Theme" uid="uid://d0f0aa3kldwm3" path="res://Scenes/UI/Panel/WoodenPanel.tres" id="6_dnf2n"]
+[ext_resource type="Script" path="res://Scripts/Karya/Karya6.cs" id="1_kasiv"]
+[ext_resource type="PackedScene" uid="uid://tg7k2dmpf8eo" path="res://Scenes/UI/board.tscn" id="2_863ar"]
+[ext_resource type="Theme" uid="uid://cerqnw4pbtnl2" path="res://Scenes/UI/game_ui_theme.tres" id="3_lk3u0"]
+[ext_resource type="Script" path="res://Scripts/UI/ButtonToWelcom.cs" id="4_50xfv"]
+[ext_resource type="PackedScene" uid="uid://d2ripogbqg3ku" path="res://Scenes/Music/BG_Music2.tscn" id="5_nvq08"]
+[ext_resource type="Theme" uid="uid://d0f0aa3kldwm3" path="res://Assets/WoodenPanel.tres" id="6_a4pkb"]
 
 [node name="Node2D" type="Node2D"]
-script = ExtResource("1_cw8p6")
+script = ExtResource("1_kasiv")
 
-[node name="Board" parent="." instance=ExtResource("2_xwn8i")]
+[node name="Board" parent="." instance=ExtResource("2_863ar")]
 
 [node name="HBoxContainer" type="HBoxContainer" parent="."]
 offset_left = 17.0
@@ -23,18 +23,18 @@ custom_minimum_size = Vector2(20, 20)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
-theme = ExtResource("3_8t77x")
+theme = ExtResource("3_lk3u0")
 theme_type_variation = &"BackButton"
-script = ExtResource("4_ldt6i")
+script = ExtResource("4_50xfv")
 
 [node name="Label" type="Label" parent="HBoxContainer"]
 layout_mode = 2
 size_flags_horizontal = 4
-theme = ExtResource("3_8t77x")
+theme = ExtResource("3_lk3u0")
 theme_override_font_sizes/font_size = 14
 text = "Kembali"
 
-[node name="BgMusic2" parent="." instance=ExtResource("5_o3738")]
+[node name="BgMusic2" parent="." instance=ExtResource("5_nvq08")]
 position = Vector2(29, 28)
 
 [node name="VBoxContainer" type="VBoxContainer" parent="."]
@@ -52,19 +52,19 @@ size_flags_horizontal = 4
 custom_minimum_size = Vector2(25, 25)
 layout_mode = 2
 size_flags_vertical = 4
-theme = ExtResource("3_8t77x")
+theme = ExtResource("3_lk3u0")
 theme_type_variation = &"PrevButton"
 
 [node name="PanelContainer" type="PanelContainer" parent="VBoxContainer/HBoxContainer2"]
 custom_minimum_size = Vector2(150, 0)
 layout_mode = 2
 size_flags_vertical = 4
-theme = ExtResource("6_dnf2n")
+theme = ExtResource("6_a4pkb")
 theme_type_variation = &"WoodenPanel"
 
 [node name="Label" type="Label" parent="VBoxContainer/HBoxContainer2/PanelContainer"]
 layout_mode = 2
-theme = ExtResource("3_8t77x")
+theme = ExtResource("3_lk3u0")
 theme_override_font_sizes/font_size = 11
 text = "Ini Text"
 horizontal_alignment = 1
@@ -75,7 +75,7 @@ custom_minimum_size = Vector2(25, 25)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
-theme = ExtResource("3_8t77x")
+theme = ExtResource("3_lk3u0")
 theme_type_variation = &"NextButton"
 
 [connection signal="pressed" from="HBoxContainer/Button" to="HBoxContainer/Button" method="_on_pressed"]

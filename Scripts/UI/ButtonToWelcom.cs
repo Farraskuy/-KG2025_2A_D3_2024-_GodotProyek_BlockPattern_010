@@ -4,7 +4,7 @@ using System;
 public partial class ButtonToWelcom : Button
 {
 	public void _on_pressed() {
-		GetTree().ChangeSceneToFile("res://Scenes/Welcome.tscn");
+		GetTree().ChangeSceneToFile("res://Scenes/UI/Welcome.tscn");
 	}
 	
 	// Called when the node enters the scene tree for the first time.

@@ -10,6 +10,8 @@ public partial class Karya1 : Node2D
 	private BentukDasar _bentukDasar = new BentukDasar();
 	private TransformasiFast _transformasi = new TransformasiFast();
 	
+	Label mylabel;
+	
 	private float[] midPoint;
 	public override void _Ready()
 	{
@@ -17,19 +19,27 @@ public partial class Karya1 : Node2D
 		ScreenUtils.Initialize(GetViewport()); 
 		QueueRedraw();
 		
+		mylabel = GetNode<Label>("Label");
+		
 		midPoint = ScreenUtils.ConvertToKartesian(0, 0, 0, 0, ScreenUtils.MarginLeft, ScreenUtils.MarginTop);
 	}
 
 	public override void _Draw()
 	{
-		MarginPixel();
-		MyGaris();
-		MyPersegi();
-		MyPersegiPanjang();
-		MySegitigaSikuSiku();
-		MyTrapesiumSiku();
-		MyTrapesiumSamaKaki();
-		MyJajarGenjang();
+		//MarginPixel();
+		//MyGaris();
+		//MyPersegi();
+		//MyPersegiPanjang();
+		//MySegitigaSikuSiku();
+		//MyTrapesiumSiku();
+		//MyTrapesiumSamaKaki();
+		//MyJajarGenjang();
+	}
+	
+	public override void _Process(double delta) {
+		Vector2 mousePosition = GetViewport().GetMousePosition();
+		
+		mylabel.Text = $"Mouse x:{mousePosition.X} y:{mousePosition.Y}";	
 	}
 
 	// 1. Transformasi: Translasi (Pergeseran)

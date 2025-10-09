@@ -11,13 +11,13 @@ config_version=5
 [application]
 
 config/name="[KG2025_2A_D4_2024]_Modul3_010"
-run/main_scene="res://Scenes/Welcome.tscn"
+run/main_scene="res://Scenes/UI/Welcome.tscn"
 config/features=PackedStringArray("4.3", "C#", "Forward Plus")
 config/icon="res://icon.svg"
 
 [autoload]
 
-KaryaLayout="*res://Scenes/KaryaLayout.tscn"
+KaryaLayout="*res://Scenes/UI/KaryaLayout.tscn"
 
 [display]
 

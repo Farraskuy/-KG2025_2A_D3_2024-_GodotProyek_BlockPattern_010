@@ -63,8 +63,6 @@ public partial class BentukDasar: RefCounted, IDisposable
 		return CheckPrimitifAndCall(() => _primitif.EllipseMidpoint((int)titikAwal.X, (int)titikAwal.Y, radiusX, radiusY));
 	}
 	
-	
-
 	private List<Vector2> CheckPrimitifAndCall(Func<List<Vector2>> action)
 	{
 		List<Vector2> checkResult = NodeUtils.CheckPrimitif(_primitif);
@@ -72,8 +70,6 @@ public partial class BentukDasar: RefCounted, IDisposable
 		return action();
 	}
 	
-	
-
 	public List<Vector2> Polygon(List<Vector2> points)
 	{
 		List<Vector2> checkResult = NodeUtils.CheckPrimitif(_primitif);

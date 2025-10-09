@@ -1,4 +1,4 @@
-[gd_resource type="Theme" load_steps=42 format=4 uid="uid://cerqnw4pbtnl2"]
+[gd_resource type="Theme" load_steps=45 format=4 uid="uid://cerqnw4pbtnl2"]
 
 [ext_resource type="Texture2D" uid="uid://bxqir1tft8c23" path="res://Assets/UI/Sprite sheet for Basic Pack.png" id="1_pkmg6"]
 [ext_resource type="FontFile" uid="uid://burqft8ywuujk" path="res://Assets/fonts/Righteous-Regular.ttf" id="2_j35l3"]
@@ -58,6 +58,18 @@ texture_margin_right = 3.90874
 texture_margin_bottom = 4.35545
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_akjg3"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_htvqf"]
+atlas = ExtResource("1_pkmg6")
+region = Rect2(275, 178, 90, 27)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_7d0iv"]
+texture = SubResource("AtlasTexture_htvqf")
+texture_margin_left = 4.93587
+texture_margin_top = 4.60469
+texture_margin_right = 4.58001
+texture_margin_bottom = 6.83118
+region_rect = Rect2(0, 0, 90, 27)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_0emfg"]
 atlas = ExtResource("1_pkmg6")
@@ -2251,6 +2263,8 @@ region = Rect2(420, 82, 7, 12)
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_m4813"]
 texture = SubResource("AtlasTexture_7sm2y")
 
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_j5rbc"]
+
 [sub_resource type="FontVariation" id="FontVariation_je876"]
 base_font = ExtResource("2_j35l3")
 variation_face_index = 2
@@ -2331,6 +2345,8 @@ Label/constants/shadow_outline_size = 1
 Label/font_sizes/font_size = 16
 Label/fonts/font = ExtResource("2_j35l3")
 Label/styles/normal = SubResource("StyleBoxEmpty_akjg3")
+MenuBarShape/base_type = &"PanelContainer"
+MenuBarShape/styles/panel = SubResource("StyleBoxTexture_7d0iv")
 MenuPanel/base_type = &"PanelContainer"
 MenuPanel/styles/panel = SubResource("StyleBoxTexture_gkdob")
 NextButton/base_type = &"Button"
@@ -2363,6 +2379,8 @@ PrevButton/styles/focus = SubResource("StyleBoxTexture_7ibel")
 PrevButton/styles/hover = SubResource("StyleBoxTexture_baaic")
 PrevButton/styles/normal = SubResource("StyleBoxTexture_m4813")
 PrevButton/styles/pressed = SubResource("StyleBoxTexture_baaic")
+ShapeMenuBar/base_type = &"PanelContainer"
+ShapeMenuBar/styles/panel = SubResource("StyleBoxTexture_j5rbc")
 StartMenuButton/base_type = &"Button"
 StartMenuButton/colors/font_color = Color(0.271948, 0.177004, 0.114231, 1)
 StartMenuButton/fonts/font = SubResource("FontVariation_je876")

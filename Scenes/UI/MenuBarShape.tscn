@@ -1,0 +1,18 @@
+[gd_scene load_steps=2 format=3 uid="uid://cbb7qb8i1xnjj"]
+
+[ext_resource type="Theme" uid="uid://cerqnw4pbtnl2" path="res://Scenes/UI/game_ui_theme.tres" id="1_xe5yn"]
+
+[node name="MenuBarShape" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PanelContainer" type="PanelContainer" parent="."]
+layout_mode = 1
+offset_right = 639.0
+offset_bottom = 73.0
+theme = ExtResource("1_xe5yn")
+theme_type_variation = &"MenuBarShape"

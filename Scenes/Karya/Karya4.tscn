@@ -1,15 +1,15 @@
 [gd_scene load_steps=6 format=3 uid="uid://dvdwbuf4b11k3"]
 
-[ext_resource type="Script" path="res://Scripts/Karya4.cs" id="1_cpcvm"]
-[ext_resource type="PackedScene" uid="uid://tg7k2dmpf8eo" path="res://Scenes/UI/board.tscn" id="2_31lsc"]
-[ext_resource type="Theme" uid="uid://cerqnw4pbtnl2" path="res://Scenes/UI/game_ui_theme.tres" id="2_bdj7h"]
-[ext_resource type="Script" path="res://Scripts/ButtonToWelcom.cs" id="3_6uj1a"]
-[ext_resource type="PackedScene" uid="uid://d2ripogbqg3ku" path="res://Scenes/Music/BG_Music2.tscn" id="4_rss33"]
+[ext_resource type="Script" path="res://Scripts/Karya/Karya4.cs" id="1_favic"]
+[ext_resource type="PackedScene" uid="uid://tg7k2dmpf8eo" path="res://Scenes/UI/board.tscn" id="2_pqlk1"]
+[ext_resource type="Theme" uid="uid://cerqnw4pbtnl2" path="res://Scenes/UI/game_ui_theme.tres" id="3_pcmqd"]
+[ext_resource type="Script" path="res://Scripts/UI/ButtonToWelcom.cs" id="4_5uwo5"]
+[ext_resource type="PackedScene" uid="uid://d2ripogbqg3ku" path="res://Scenes/Music/BG_Music2.tscn" id="5_3dy3r"]
 
 [node name="Node2D" type="Node2D"]
-script = ExtResource("1_cpcvm")
+script = ExtResource("1_favic")
 
-[node name="Board" parent="." instance=ExtResource("2_31lsc")]
+[node name="Board" parent="." instance=ExtResource("2_pqlk1")]
 metadata/_edit_use_anchors_ = true
 
 [node name="HBoxContainer" type="HBoxContainer" parent="."]
@@ -23,18 +23,18 @@ custom_minimum_size = Vector2(20, 20)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
-theme = ExtResource("2_bdj7h")
+theme = ExtResource("3_pcmqd")
 theme_type_variation = &"BackButton"
-script = ExtResource("3_6uj1a")
+script = ExtResource("4_5uwo5")
 
 [node name="Label" type="Label" parent="HBoxContainer"]
 layout_mode = 2
 size_flags_horizontal = 4
-theme = ExtResource("2_bdj7h")
+theme = ExtResource("3_pcmqd")
 theme_override_font_sizes/font_size = 14
 text = "Kembali"
 
-[node name="BgMusic2" parent="." instance=ExtResource("4_rss33")]
+[node name="BgMusic2" parent="." instance=ExtResource("5_3dy3r")]
 position = Vector2(29, 28)
 
 [connection signal="pressed" from="HBoxContainer/Button" to="HBoxContainer/Button" method="_on_pressed"]

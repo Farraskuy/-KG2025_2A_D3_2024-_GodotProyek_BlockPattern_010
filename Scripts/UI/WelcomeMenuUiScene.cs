@@ -101,27 +101,27 @@ public partial class WelcomeMenuUiScene : Control
 	}
 	
 	public void _on_btn_karya_1_pressed() {
-		GetTree().ChangeSceneToFile("res://Scenes/Karya1.tscn");
+		GetTree().ChangeSceneToFile("res://Scenes/Karya/Karya1.tscn");
 	}
 	
 	public void _on_btn_karya_2_pressed() {
-		GetTree().ChangeSceneToFile("res://Scenes/Karya2.tscn");
+		GetTree().ChangeSceneToFile("res://Scenes/Karya/Karya2.tscn");
 	}
 	
 	public void _on_btn_karya_3_pressed() {
-		GetTree().ChangeSceneToFile("res://Scenes/Karya3.tscn");
+		GetTree().ChangeSceneToFile("res://Scenes/Karya/Karya3.tscn");
 	}
 	
 	public void _on_btn_karya_4_pressed() {
-		GetTree().ChangeSceneToFile("res://Scenes/Karya4.tscn");
+		GetTree().ChangeSceneToFile("res://Scenes/Karya/Karya4.tscn");
 	}
 	
 	public void _on_btn_karya_5_pressed() {
-		GetTree().ChangeSceneToFile("res://Scenes/Karya5.tscn");
+		GetTree().ChangeSceneToFile("res://Scenes/Karya/Karya5.tscn");
 	}
 	
 	public void _on_btn_karya_6_pressed() {
-		GetTree().ChangeSceneToFile("res://Scenes/Karya6.tscn");
+		GetTree().ChangeSceneToFile("res://Scenes/Karya/Karya6.tscn");
 	}
 	
 	public void _on_btn_exit_pressed() {
